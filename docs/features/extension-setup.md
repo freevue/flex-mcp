@@ -34,7 +34,7 @@ FLEX_EXTENSION_SERVER_URL=https://flex-mcp.freevue.dev FLEX_EXTENSION_DEMO=1 pnp
 
 이름을 바꾼 빌드를 적용하려면 `chrome://extensions`에서 기존 확장의 새로고침 버튼을 누릅니다. 이름이 갈피로 표시됩니다.
 
-개인 설치본은 공개 확장과 다른 폴더에 둡니다. 로컬 조회 원본이 있는 PC에서는 저장소 루트에서 `node .local/flex-mcp/chrome/build.mjs`를 실행합니다. `apps/chrome-extension/dist-personal` 폴더를 Chrome의 개발자 모드에서 로드합니다. 이 폴더를 공개 저장소나 공개 배포에 올리지 않습니다.
+개인 설치본은 공개 확장과 다른 폴더에 둡니다. 로컬 조회 원본이 있는 PC에서는 저장소 루트에서 `node .local/flex-mcp/chrome/build.mjs`를 실행합니다. `apps/chrome-extension/dist-personal` 폴더를 Chrome의 개발자 모드에서 로드합니다. 이 폴더를 공개 저장소나 공개 배포에 올리지 않습니다. 개인 설치본은 일정 제목을 고정 문구 `일정`으로 바꾼 뒤 전달합니다. 원제목과 참석자 정보는 Chrome 밖으로 보내지 않습니다.
 
 1. 설치한 Chrome 프로필에서 `https://flex.team`을 열고 로그인합니다.
 2. 개인 설치본 팝업을 엽니다. 최초 등록이라면 확장이 Flex 계정을 확인하고 일회용 코드를 표시합니다.
